@@ -2,6 +2,8 @@
 
 ## Setup Guide
 ### Prerequisites
+1. Windows or Mac Laptop
+2. Micro USB Cable
 ### Install Drivers
 Install the NodeMCU Windows or Mac Drivers provided on the memory stick or from the links below. You may need to restart your machine for the driver to be registered.
 
@@ -19,6 +21,14 @@ AP Name: GrayHomeLTE
 
 Password: spacious
 ### Verify
-
+1. Once the NodeMU board is installed using the steps above, select the following settings from the Tools menu,
+* Board: NodeMCU 0.9 (ESP-12 Module)
+* CPU Frequency: 80Mhz
+* Upload Speed: 230400 (or 115200 if that doesn't work)
+* Port: cu.wchusbserial1410
+2. Go to File -> Examples -> esp8266 -> BlinkWithoutDelay
+3. Unplug the device
+4. Hold down the Flash button and plug the device back in, and wait a few second
+5. Click the Upload button
 ## What Is The NodeMCU?
 ### Pinout Diagram
