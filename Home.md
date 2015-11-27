@@ -9,6 +9,7 @@ Install the Windows or Mac Drivers. You may need to restart your machine for the
 2. Start Arduino and open Preferences window.
 3. Enter http://arduino.esp8266.com/stable/package_esp8266com_index.json into Additional Board Manager URLs field. You can add multiple URLs, separating them with commas.
 4. Open Boards Manager from Tools > Board menu and install esp8266 platform (and don't forget to select your ESP8266 board from Tools > Board menu after installation).
+
 ### Wifi Details
 AP Name: GrayHomeLTE
 
