@@ -49,3 +49,10 @@ Once you can successfully upload a sketch to the NodeMCU, you are ready to test 
 
 ### Pinout Diagram
 ![](http://www.cnx-software.com/wp-content/uploads/2015/10/NodeMCU_v0.9_Pinout.png)
+
+### Challenge
+
+It's time for you to take the reigns. Now that you have the NodeMCU up and running, you are free to experiment and development whatever you can imagine. Here are some examples of what you can try achieve to day,
+
+1. Turn an AC device on and off using the provided Relay Box.
+2. Connect to a custom web server and control devices from a web page. (Firebase can be handy here: https://www.firebase.com/)
