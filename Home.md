@@ -33,7 +33,7 @@ Install the NodeMCU Windows or Mac Drivers provided on the memory stick or from 
   * Port: cu.wchusbserial1410
 2. Go to File -> Examples -> esp8266 -> BlinkWithoutDelay
 3. Unplug the device
-4. Hold down the Flash button and plug the device back in, and wait a few seconds
+4. Hold down the Flash button and and press the Reset button to allow the board to be flashed
 5. Click the Upload button and wait for the upload to complete
 
 ### Verify Using a Wifi Sketch
@@ -44,7 +44,7 @@ Once you can successfully upload a sketch to the NodeMCU, you are ready to test 
   * SSID: GrayHomeLTE
   * Password: spacious
 3. Unplug the device
-4. Hold down the Flash button and plug the device back in, and wait a few seconds
+4. Hold down the Flash button and and press the Reset button to allow the board to be flashed
 5. Click the Upload button and wait for the upload to complete
 
 ### Pinout Diagram
