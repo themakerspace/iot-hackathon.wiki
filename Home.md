@@ -8,7 +8,7 @@ The ESP8266 is a popular, inexpensive WiFi/microcontroller system-on-chip (SoC).
 
 ### Gotcha's
 
-1. When specifying the pin numbers use the GPIO values not the values on the board.
+1. When specifying the pin numbers use the GPIO values in the diagram below, and not the values on the board.
 
 ## Setup Guide
 ### Prerequisites
