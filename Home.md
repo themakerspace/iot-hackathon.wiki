@@ -4,8 +4,11 @@
 
 ## Setup Guide
 ### Prerequisites
+
 1. Windows or Mac Laptop
 2. Micro USB Cable
+3. Any components you wish to mess around with
+
 ### Install Drivers
 Install the NodeMCU Windows or Mac Drivers provided on the memory stick or from the links below. You may need to restart your machine for the driver to be registered.
 
