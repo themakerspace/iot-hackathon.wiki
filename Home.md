@@ -9,7 +9,6 @@ The ESP8266 is a popular, inexpensive WiFi/microcontroller system-on-chip (SoC).
 ### Gotcha's
 
 1. When specifying the pin numbers use the GPIO values not the values on the board.
-2. HIGH and LOW are inverted, i.e. LOW = HIGH and HIGH = LOW for both inputs and outputs.
 
 ## Setup Guide
 ### Prerequisites
