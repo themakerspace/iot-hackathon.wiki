@@ -8,6 +8,7 @@ Install the Windows or Mac Drivers. You may need to restart your machine for the
 Install the latest Arduino IDE.
 ### Wifi Details
 AP Name: GrayHomeLTE
+
 Password: spacious
 ### Verify
 
