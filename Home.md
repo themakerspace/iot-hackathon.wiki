@@ -1,6 +1,10 @@
 ## Welcome
 
+Thank you for deciding to attend the Hackathon. The session is going to be very adhoc and user driven. The primary board we are going to use is the NodeMCU which enables you to connect to any Wifi network and interact with hardware through the internet.
+
 ## What Is The NodeMCU?
+
+The ESP8266 is a popular, inexpensive WiFi/microcontroller system-on-chip (SoC). Although it can be programmed like any microcontroller, the ESP8266’s popularity was gained as a simple, serially-controlled WiFi gateway. Using an AT command set, any microcontroller with a UART can use the ESP8266 to connect to WiFi networks, and interact with the rest of the Internet world over TCP or UDP. It’s an easy (and cheap!) way to get your Arduino on the Internet!
 
 ## Setup Guide
 ### Prerequisites
