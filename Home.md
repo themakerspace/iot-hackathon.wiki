@@ -1,5 +1,7 @@
 ## Welcome
 
+## What Is The NodeMCU?
+
 ## Setup Guide
 ### Prerequisites
 1. Windows or Mac Laptop
@@ -16,19 +18,27 @@ Install the NodeMCU Windows or Mac Drivers provided on the memory stick or from 
 3. Enter http://arduino.esp8266.com/stable/package_esp8266com_index.json into Additional Board Manager URLs field. You can add multiple URLs, separating them with commas.
 4. Open Boards Manager from Tools > Board menu and install esp8266 platform (and don't forget to select your ESP8266 board from Tools > Board menu after installation).
 
-### Wifi Details
-AP Name: GrayHomeLTE
-
-Password: spacious
-### Verify
-1. Once the NodeMU board is installed using the steps above, select the following settings from the Tools menu,
-* Board: NodeMCU 0.9 (ESP-12 Module)
-* CPU Frequency: 80Mhz
-* Upload Speed: 230400 (or 115200 if that doesn't work)
-* Port: cu.wchusbserial1410
+### Verify Using a Blink Sketch
+1. Once the NodeMU board is installed using the steps above, select the following settings from the Tools menu
+  * Board: NodeMCU 0.9 (ESP-12 Module)
+  * CPU Frequency: 80Mhz
+  * Upload Speed: 230400 (or 115200 if that doesn't work)
+  * Port: cu.wchusbserial1410
 2. Go to File -> Examples -> esp8266 -> BlinkWithoutDelay
 3. Unplug the device
-4. Hold down the Flash button and plug the device back in, and wait a few second
-5. Click the Upload button
-## What Is The NodeMCU?
+4. Hold down the Flash button and plug the device back in, and wait a few seconds
+5. Click the Upload button and wait for the upload to complete
+
+### Verify Using a Wifi Sketch
+Once you can successfully upload a sketch to the NodeMCU, you are ready to test the Wifi.
+
+1. Go to File -> Examples -> ESP8266WiFi -> WifiClient
+2. Edit the 'ssid' and 'password' variables using the following:
+  * SSID: GrayHomeLTE
+  * Password: spacious
+3. Unplug the device
+4. Hold down the Flash button and plug the device back in, and wait a few seconds
+5. Click the Upload button and wait for the upload to complete
+
 ### Pinout Diagram
+![](http://www.cnx-software.com/wp-content/uploads/2015/10/NodeMCU_v0.9_Pinout.png)
