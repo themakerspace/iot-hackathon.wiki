@@ -46,7 +46,7 @@ Once you can successfully upload a sketch to the NodeMCU, you are ready to test 
 1. Go to File -> Examples -> ESP8266WiFi -> WifiClient
 2. Edit the 'ssid' and 'password' variables using the following:
   * SSID: GrayHomeLTE
-  * Password: spacious
+  * Password: ****
 3. Unplug the device
 4. Hold down the Flash button and and press the Reset button to allow the board to be flashed
 5. Click the Upload button and wait for the upload to complete
@@ -55,7 +55,6 @@ Once you can successfully upload a sketch to the NodeMCU, you are ready to test 
 ![](http://www.cnx-software.com/wp-content/uploads/2015/10/NodeMCU_v0.9_Pinout.png)
 
 ### Challenges
-
 It's time for you to take the reigns. Now that you have the NodeMCU up and running, you are free to experiment and develop whatever you can imagine. Here are some examples of what you can try achieve today,
 
 1. Turn an AC device on and off using the provided Relay Box.
