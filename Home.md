@@ -9,6 +9,7 @@ The ESP8266 is a popular, inexpensive WiFi/microcontroller system-on-chip (SoC).
 ### Gotchas
 
 1. When specifying the pin numbers use the GPIO values in the diagram below, and not the values on the board.
+2. The NodeMCU runs at 3.3V which means if you need to drive 5V components you will need step-up converters or transistor/logic-level setups.
 
 ## Setup Guide
 ### Prerequisites
