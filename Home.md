@@ -6,7 +6,7 @@ Thank you for attending the IoT Hackathon. The session is going to be very adhoc
 
 The ESP8266 is a popular, inexpensive WiFi/microcontroller system-on-chip (SoC). Although it can be programmed like any microcontroller, the ESP8266’s popularity was gained as a simple, serially-controlled WiFi gateway. Using an AT command set, any microcontroller with a UART can use the ESP8266 to connect to WiFi networks, and interact with the rest of the Internet world over TCP or UDP. It’s an easy (and cheap!) way to get your Arduino on the Internet!
 
-### Gotcha's
+### Gotchas
 
 1. When specifying the pin numbers use the GPIO values in the diagram below, and not the values on the board.
 
