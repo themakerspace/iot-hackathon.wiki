@@ -1,6 +1,6 @@
 ## Welcome
 
-Thank you for deciding to attend the Hackathon. The session is going to be very adhoc and user driven. The primary board we are going to use is the NodeMCU which enables you to connect to any Wifi network and interact with hardware through the internet.
+Thank you for attending the IoT Hackathon. The session is going to be very adhoc and user driven. The primary board we are going to use is the NodeMCU which enables you to connect to any Wifi network and interact with hardware through the internet.
 
 ## What is the NodeMCU?
 
@@ -20,8 +20,8 @@ The ESP8266 is a popular, inexpensive WiFi/microcontroller system-on-chip (SoC).
 ### Install Drivers
 Install the NodeMCU Windows or Mac Drivers provided on the memory stick or from the links below. You may need to restart your machine for the driver to be registered.
 
-* http://en.doit.am/CH341SER.zip
-* http://www.doit.am/CH341SER_MAC.ZIP
+* http://en.doit.am/CH341SER.zip (Windows)
+* http://www.doit.am/CH341SER_MAC.ZIP (OSX)
 
 ### Install Software
 1. Install the Arduino IDE from the memory sticks provided, or from the Arduino website if you are doing this beforehand.
